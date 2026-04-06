@@ -1,0 +1,5 @@
+Jogador;4630
+Jogador;3210
+Jogador;3070
+Jogador;2840
+Jogador;2070
